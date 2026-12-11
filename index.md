@@ -3,7 +3,7 @@ layout: default
 ---
 
 <section class="hero">
-  <div class="goggle" aria-hidden="true"><div class="eye"><div class="pupil"></div></div></div>
+  <div class="emblem" aria-hidden="true"></div>
   <p class="eyebrow">Tech Lead</p>
   <h1>Building secure, scalable and AI-powered products.</h1>
   <p class="key">“A Small Potato Bring and Handling A Minions Team.”</p>
