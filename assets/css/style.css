@@ -116,3 +116,17 @@ h2{margin:48px 0 16px;font-size:1.7rem;display:inline-block;padding:2px 16px;bac
 .post-nav a span{display:block;font-size:.8rem;opacity:.7}
 .post-nav .next{text-align:right;margin-left:auto}
 @media(max-width:600px){.post-nav{flex-direction:column}.post-nav a{max-width:none}.site-nav{margin-left:0}}
+
+/* Reading progress + table of contents */
+.progress{position:fixed;top:0;left:0;right:0;height:6px;z-index:100;background:transparent}
+.progress span{display:block;height:100%;background:var(--yellow);border-bottom:3px solid var(--black);transform-origin:left;transform:scaleX(0)}
+.article h2,.article h3{scroll-margin-top:20px}
+.toc{background:#fff6c2;border:3px solid var(--black);border-radius:12px;padding:10px 16px;margin:16px 0 8px;font-size:.92rem}
+.toc[hidden]{display:none}
+.toc summary{cursor:pointer;font-weight:700;color:var(--denim-d)}
+.toc ol{margin:8px 0 0;padding-left:0;list-style:none}
+.toc li{margin:3px 0}
+.toc ol ol{margin:2px 0 4px 14px;font-size:.88em}
+.toc a{text-decoration:none;font-weight:500}
+.toc a:hover,.toc a.active{text-decoration:underline;color:var(--black);font-weight:700}
+@media(min-width:1280px){.toc{position:fixed;top:120px;left:max(16px,calc(50% - 460px - 280px));width:250px;max-height:calc(100vh - 160px);overflow-y:auto;margin:0;z-index:2}}
